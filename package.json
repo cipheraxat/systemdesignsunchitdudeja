@@ -1,0 +1,14 @@
+{
+  "name": "system-design-learning-site",
+  "version": "1.0.0",
+  "description": "Static HTML learning site for Sunchit Dudeja's System Design Interview Preparation Series",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "npx serve dist"
+  },
+  "dependencies": {
+    "glob": "^11.0.1",
+    "marked": "^15.0.7"
+  }
+}

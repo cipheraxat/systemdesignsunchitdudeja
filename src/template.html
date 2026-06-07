@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{pageTitle}}</title>
+  <link rel="stylesheet" href="{{assetPrefix}}assets/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/java.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body class="{{bodyClass}}" data-day="{{dayNumber}}">
+  <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle navigation">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a href="{{assetPrefix}}index.html" class="site-title">System Design Series</a>
+      <p class="site-subtitle">By Sunchit Dudeja</p>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+  </aside>
+
+  <div class="layout">
+    <header class="page-header">
+      <div class="page-header-meta">
+        {{headerMeta}}
+      </div>
+      {{completeCheckbox}}
+    </header>
+
+    <main class="main-content">
+      <article class="lesson-content" id="lessonContent">
+        {{content}}
+      </article>
+
+      <nav class="lesson-nav">
+        {{prevLink}}
+        {{nextLink}}
+      </nav>
+    </main>
+
+    <aside class="toc-rail" id="tocRail">
+      <h3 class="toc-title">On this page</h3>
+      <nav class="toc-nav">{{toc}}</nav>
+    </aside>
+  </div>
+
+  <script>
+    window.__CURRICULUM__ = {{curriculumJson}};
+    window.__CURRENT_DAY__ = {{dayNumberJson}};
+    window.__ASSET_PREFIX__ = "{{assetPrefix}}";
+  </script>
+  <script src="{{assetPrefix}}assets/app.js"></script>
+</body>
+</html>
